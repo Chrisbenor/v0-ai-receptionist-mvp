@@ -4,7 +4,6 @@ import { useState } from "react"
 import { Search, Filter, Download, Mail, Phone, Calendar, Tag, MoreVertical, X, ChevronRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useSearchParams } from "next/navigation"
-import Loading from "./loading"
 
 const mockLeads = [
   {
@@ -302,8 +301,4 @@ export default function LeadsPage() {
       )}
     </div>
   )
-}
-
-export function Loading() {
-  return null
 }
