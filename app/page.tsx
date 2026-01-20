@@ -328,13 +328,20 @@ export default function Home() {
             >
               Industries
             </Link>
-            <Button
-              onClick={handleStartTrial}
-              size="sm"
-              className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-semibold shadow-lg shadow-purple-900/30 transition-all hover:scale-105 active:scale-95 rounded-lg"
+            <Link
+              href="/login"
+              className="text-sm text-white/60 hover:text-white transition-colors hidden md:block"
             >
-              Try the AI Assistant
-            </Button>
+              Log in
+            </Link>
+            <Link href="/start-free-trial">
+              <Button
+                size="sm"
+                className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-semibold shadow-lg shadow-purple-900/30 transition-all hover:scale-105 active:scale-95 rounded-lg"
+              >
+                Start Free Trial
+              </Button>
+            </Link>
           </nav>
         </div>
       </header>
@@ -378,13 +385,14 @@ export default function Home() {
 
                 <div className="space-y-4">
                   <div className="flex flex-col sm:flex-row gap-4">
-                    <Button
-                      onClick={handleStartTrial}
-                      size="lg"
-                      className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold text-lg px-10 py-7 h-auto rounded-2xl shadow-[0_0_40px_rgba(168,85,247,0.3)] border border-white/10 transition-all hover:scale-105 active:scale-95 hover:shadow-[0_0_60px_rgba(168,85,247,0.5)]"
-                    >
-                      Try It Free Now
-                    </Button>
+                    <Link href="/start-free-trial">
+                      <Button
+                        size="lg"
+                        className="bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold text-lg px-10 py-7 h-auto rounded-2xl shadow-[0_0_40px_rgba(168,85,247,0.3)] border border-white/10 transition-all hover:scale-105 active:scale-95 hover:shadow-[0_0_60px_rgba(168,85,247,0.5)]"
+                      >
+                        Start Free Trial
+                      </Button>
+                    </Link>
                     <Button
                       size="lg"
                       variant="outline"
@@ -708,13 +716,14 @@ export default function Home() {
               </p>
 
               <div className="flex justify-center mt-10">
-                <Button
-                  onClick={handleStartTrial}
-                  size="lg"
-                  className="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-lg px-12 py-7 h-auto rounded-xl shadow-2xl shadow-purple-500/30"
-                >
-                  Try the AI Assistant
-                </Button>
+                <Link href="/start-free-trial">
+                  <Button
+                    size="lg"
+                    className="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-lg px-12 py-7 h-auto rounded-xl shadow-2xl shadow-purple-500/30"
+                  >
+                    Start Free Trial
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
@@ -899,12 +908,11 @@ export default function Home() {
                       </li>
                     </ul>
                   </div>
-                  <Button
-                    onClick={handleStartTrial}
-                    className="w-full bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold py-6 rounded-xl shadow-lg shadow-purple-900/30 transition-all hover:scale-[1.02] active:scale-[0.98]"
-                  >
-                    Start Free Trial
-                  </Button>
+                  <Link href="/start-free-trial" className="block">
+                    <Button className="w-full bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold py-6 rounded-xl shadow-lg shadow-purple-900/30 transition-all hover:scale-[1.02] active:scale-[0.98]">
+                      Start Free Trial
+                    </Button>
+                  </Link>
                 </div>
 
                 {/* Pro plan pricing card */}
@@ -929,12 +937,11 @@ export default function Home() {
                       For growing businesses that need scheduling and routing.
                     </p>
 
-                    <Button
-                      onClick={handleStartTrial}
-                      className="w-full bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold text-lg py-6 rounded-xl shadow-lg shadow-purple-900/30 transition-all hover:scale-105 active:scale-95"
-                    >
-                      Start Free Trial
-                    </Button>
+                    <Link href="/start-free-trial" className="block">
+                      <Button className="w-full bg-gradient-to-r from-purple-500 to-pink-600 hover:from-purple-600 hover:to-pink-700 text-white font-bold text-lg py-6 rounded-xl shadow-lg shadow-purple-900/30 transition-all hover:scale-105 active:scale-95">
+                        Start Free Trial
+                      </Button>
+                    </Link>
 
                     <div className="pt-4 space-y-4">
                       <p className="text-sm text-white/50 font-medium">Everything in Starter, plus:</p>
@@ -1021,13 +1028,14 @@ export default function Home() {
                 </div>
               </div>
 
-              <Button
-                onClick={handleStartTrial}
-                size="lg"
-                className="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-xl px-16 py-8 h-auto rounded-xl shadow-2xl shadow-purple-500/40 border border-white/10"
-              >
-                Start Your Free Trial
-              </Button>
+              <Link href="/start-free-trial">
+                <Button
+                  size="lg"
+                  className="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white font-bold text-xl px-16 py-8 h-auto rounded-xl shadow-2xl shadow-purple-500/40 border border-white/10"
+                >
+                  Start Your Free Trial
+                </Button>
+              </Link>
             </div>
           </div>
         </section>
