@@ -1,16 +1,17 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Inter, Rubik, Roboto_Mono } from "next/font/google"
+import { Inter, Noto_Sans, Roboto_Mono, Rubik } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
-const rubik = Rubik({
+const inter = Inter({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800", "900"],
   variable: "--font-heading",
   display: "swap",
 })
 
-const inter = Inter({
+const notoSans = Noto_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-sans",
@@ -20,6 +21,12 @@ const inter = Inter({
 const robotoMono = Roboto_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
+  display: "swap",
+})
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  variable: "--font-rubik",
   display: "swap",
 })
 
@@ -44,7 +51,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${rubik.variable} ${robotoMono.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${notoSans.variable} ${robotoMono.variable} ${rubik.variable} font-sans antialiased`}>
         {children}
         <Analytics />
       </body>
